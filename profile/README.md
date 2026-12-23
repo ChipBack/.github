@@ -5,9 +5,8 @@ Stellar. Two officers must agree to spend it, every payout waits first, and duri
 the wait any member who disagrees can take their share back.
 
 > Status: being built for Stellar Hacks: Full Orbit. The contract runs on testnet
-> with test money. Passkey sign-up, payments, payouts and
-> chip back work at [chipback.vercel.app](https://chipback.vercel.app); the group screens are
-> not live yet.
+> with test money. Passkey sign-up, groups, payments,
+> payouts and chip back work at [chipback.vercel.app](https://chipback.vercel.app).
 > Not audited.
 
 ## The problem
