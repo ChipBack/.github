@@ -5,7 +5,9 @@ Stellar. Two officers must agree to spend it, every payout waits first, and duri
 the wait any member who disagrees can take their share back.
 
 > Status: being built for Stellar Hacks: Full Orbit. The contract runs on testnet
-> with test money. The web app is still in development. Not audited.
+> with test money. Passkey sign-up works at
+> [chipback.vercel.app](https://chipback.vercel.app); the other screens are being built.
+> Not audited.
 
 ## The problem
 
@@ -18,8 +20,8 @@ that person.
 1. Someone creates a group and names its three to five officers.
 2. An officer opens a collection: an amount per member, a target, a deadline and how
    long payouts must wait.
-3. Members pay into the contract. The web app will let them sign with a fingerprint or
-   face and pay no network fees.
+3. Members pay into the contract. They sign with a fingerprint or face, and we
+   cover the network fee.
 4. **Target missed:** every payer can be refunded in full.
 5. **Target reached:** one officer requests a payout and another approves it. The money
    does not move yet.
