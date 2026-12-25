@@ -4,10 +4,12 @@
 Stellar. Two officers must agree to spend it, every payout waits first, and during
 the wait any member who disagrees can take their share back.
 
-> Status: being built for Stellar Hacks: Full Orbit. The contract runs on testnet
-> with test money. Passkey sign-up, groups, payments,
-> payouts and chip back work at [chipback.vercel.app](https://chipback.vercel.app).
-> Not audited.
+**Start here: [ChipBack/chipback](https://github.com/ChipBack/chipback)**, all the code in one place
+
+- Live app: [chipback.vercel.app](https://chipback.vercel.app)
+- [Demo video](https://youtu.be/wZlsbRC1CcE), 99 seconds
+
+> Built for Stellar Hacks: Full Orbit. Testnet only, with test money. Not audited.
 
 ## The problem
 
@@ -22,22 +24,25 @@ that person.
    long payouts must wait.
 3. Members pay into the contract. They sign with a fingerprint or face, and we
    cover the network fee.
-4. **Target missed:** every payer can be refunded in full.
+4. **Target missed:** every payer is refunded in full.
 5. **Target reached:** one officer requests a payout and another approves it. The money
    does not move yet.
 6. **Chip back:** until it moves, any member who paid can take back an equal share of
-   what is left. If too many leave, the payout fails.
+   what is left. If that takes the collection below its target, it closes, the payout can
+   never be sent, and everyone else is refunded automatically.
 
 ## See it work
 
-On testnet, two officers tried to take a whole pot. One member chipped back, and the
-payout [failed](https://stellar.expert/explorer/testnet/tx/e22197338b49fc03fe239dc9d1c892d02107cd27dad57fd8ec0514b6d2cbc2fa).
-Every step is linked in the
-[contract README](https://github.com/ChipBack/tallypot-contracts#testnet-deployment).
+In [collection 27](https://chipback.vercel.app/collections/27), on real phones, two officers
+approved taking all the money. One member
+[chipped back](https://stellar.expert/explorer/testnet/tx/63cfc56d72a830b097f3dcaf16ac749b64248e483d0b991ce21f898dacd90a1d),
+and the other three were refunded 65 seconds later without doing anything.
 
 ## Repositories
 
-The product was first called Tallypot, so the repository names still use it.
+[chipback](https://github.com/ChipBack/chipback) has everything. We built it in four
+repositories, which hold the pull requests and issues. The product was first called
+Tallypot, so their names still use it.
 
 | Repo | Contents |
 |---|---|
@@ -45,11 +50,6 @@ The product was first called Tallypot, so the repository names still use it.
 | [tallypot-web](https://github.com/ChipBack/tallypot-web) | Web app (Next.js) |
 | [tallypot-backend](https://github.com/ChipBack/tallypot-backend) | Fee relay, indexer and alerts (TypeScript) |
 | [tallypot-docs](https://github.com/ChipBack/tallypot-docs) | Specification and plan |
-
-## Start here
-
-- [Rules and pseudocode](https://github.com/ChipBack/tallypot-docs/blob/main/ALGORITHM.md)
-- [Architecture, plan and checklist](https://github.com/ChipBack/tallypot-docs/blob/main/ARCHITECTURE.md)
 
 ## What is public
 
